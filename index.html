@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Card Trade - Secure Card Trading</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@600;700;800&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <header class="header">
+        <div class="container">
+            <nav class="nav">
+                <div class="logo">
+                    <img src="logo transparency-01.png" alt="Card Trade Logo">
+                </div>
+                <div class="nav-links">
+                    <a href="#how-it-works">How it Works</a>
+                    <a href="#protection">Protection</a>
+                    <a href="#community">Community</a>
+                    <a href="#faq">FAQ</a>
+                </div>
+                <div class="nav-actions" style="display: flex; align-items: center; gap: 16px;">
+                    <button id="theme-toggle" class="btn"
+                        style="background: none; border: 1px solid var(--border-color); padding: 8px; font-size: 1.2rem; display: flex; align-items: center; justify-content: center; color: var(--text-dark);">
+                        <span id="theme-icon">🌙</span>
+                    </button>
+                    <a href="#" class="btn btn-primary">Start Protecting Today</a>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero reveal">
+            <div class="container">
+                <div class="hero-flex">
+                    <div class="hero-content">
+                        <div class="badge">Never Trust Again. Save Your Deals.</div>
+                        <div
+                            style="display: inline-block; background: #0066ff; color: white; padding: 4px 12px; border-radius: 4px; font-size: 0.75rem; font-weight: 700; margin-bottom: 12px;">
+                            COMING SOON</div>
+                        <h1>Don't Get Scammed & <br><span style="color: var(--primary-blue)">Stop Paying Fees.</span>
+                        </h1>
+                        <p>Card Trade protects your social deals from start to finish. Never send money blindly again.
+                            Card deals get risky when trust isn't clear.</p>
+                        <div class="hero-actions">
+                            <a href="#" class="btn btn-primary">Start Protecting Today</a>
+                            <a href="#"
+                                style="color: var(--primary-blue); font-weight: 600; text-decoration: none;">Learn More
+                                →</a>
+                        </div>
+                    </div>
+                    <div class="hero-image">
+                        <img src="photo-1563013544-824ae1b704d3.jpeg" alt="Card Trade Wallet">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Market Risks -->
+        <section class="section section-bg reveal">
+            <div class="container">
+                <div class="market-flex">
+                    <div class="market-visual">
+                        <img src="https://images.unsplash.com/photo-1612404730960-5c71577fca11?w=1200&auto=format&fit=crop&q=60"
+                            alt="Trading Cards"
+                            style="width: 100%; height: auto; border-radius: 20px; object-fit: cover;">
+                    </div>
+                    <div class="market-info">
+                        <div style="color: #ef4444; font-weight: 700; font-size: 0.8rem; margin-bottom: 8px;">GETTING
+                            BURNED</div>
+                        <h2>Card deals get risky when trust isn't clear.</h2>
+                        <div class="feature-list">
+                            <div class="feature-item">
+                                <div class="icon-box">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+                                        <path d="m9 12 2 2 4-4" />
+                                    </svg>
+                                </div>
+                                <div>
+                                    <h3>Anonymous Scams</h3>
+                                    <p>Scammers take your cash and disappear before you can do anything.</p>
+                                </div>
+                            </div>
+                            <div class="feature-item">
+                                <div class="icon-box">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <path d="M12 2v20" />
+                                        <path d="m17 5-5-3-5 3v14l5 3 5-3V5Z" />
+                                    </svg>
+                                </div>
+                                <div>
+                                    <h3>Fake Reputation</h3>
+                                    <p>Vouches are easily faked and don't carry over between platforms.</p>
+                                </div>
+                            </div>
+                            <div class="feature-item">
+                                <div class="icon-box">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <circle cx="12" cy="12" r="10" />
+                                        <line x1="12" y1="8" x2="12" y2="12" />
+                                        <line x1="12" y1="16" x2="12.01" y2="16" />
+                                    </svg>
+                                </div>
+                                <div>
+                                    <h3>Chargeback Risk</h3>
+                                    <p>Sellers are left vulnerable even on protected payment platforms.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Trust Grid -->
+        <section class="section reveal">
+            <div class="container">
+                <div class="section-header">
+                    <div style="color: var(--primary-blue); font-weight: 700; margin-bottom: 8px;">HOW IT WORKS</div>
+                    <h2>Trust built into every deal.</h2>
+                    <p>Ten. Thouands of collectors choose Card Trade because it's the only platform with built-in scam
+                        protection and real-time identity verification.</p>
+                </div>
+                <div class="trust-grid">
+                    <div class="trust-card">
+                        <div class="card-num">01</div>
+                        <h3>Verify Seller</h3>
+                        <p>Check the seller's verified identity and trading history across all platforms.</p>
+                    </div>
+                    <div class="trust-card">
+                        <div class="card-num">02</div>
+                        <h3>Secure Payment</h3>
+                        <p>Funds are held securely by Card Trade until you confirm delivery.</p>
+                    </div>
+                    <div class="trust-card">
+                        <div class="card-num">03</div>
+                        <h3>Direct Delivery</h3>
+                        <p>Receive your cards with integrated shipping tracking and insurance.</p>
+                    </div>
+                    <div class="trust-card">
+                        <div class="card-num">04</div>
+                        <h3>Deal Complete</h3>
+                        <p>Once you confirm, the seller is paid instantly. No fees, no hassle.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Protection Section -->
+        <section class="section section-bg reveal" id="protection">
+            <div class="container">
+                <div class="market-flex" style="flex-direction: row-reverse;">
+                    <div class="market-visual">
+                        <img src="photo-1556742502-ec7c0e9f34b1.jpeg" alt="Secure Payment"
+                            style="width: 100%; height: auto; border-radius: 20px; object-fit: cover;">
+                    </div>
+                    <div class="market-info">
+                        <div
+                            style="color: var(--primary-blue); font-weight: 700; font-size: 0.8rem; margin-bottom: 8px;">
+                            TOTAL PROTECTION</div>
+                        <h2>Run the deal through CardTrade and you're protected.</h2>
+                        <ul style="list-style: none; padding-top: 20px;">
+                            <li style="margin-bottom: 12px; display: flex; align-items: flex-start; gap: 12px;">
+                                <div
+                                    style="width: 20px; height: 20px; color: #10b981; flex-shrink: 0; margin-top: 4px;">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3">
+                                        <polyline points="20 6 9 17 4 12" />
+                                    </svg>
+                                </div>
+                                <span>Pay for cards and money is collected.</span>
+                            </li>
+                            <li style="margin-bottom: 12px; display: flex; align-items: flex-start; gap: 12px;">
+                                <div
+                                    style="width: 20px; height: 20px; color: #10b981; flex-shrink: 0; margin-top: 4px;">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3">
+                                        <polyline points="20 6 9 17 4 12" />
+                                    </svg>
+                                </div>
+                                <span>We hold funds until deal is verified by person.</span>
+                            </li>
+                            <li style="margin-bottom: 12px; display: flex; align-items: flex-start; gap: 12px;">
+                                <div
+                                    style="width: 20px; height: 20px; color: #10b981; flex-shrink: 0; margin-top: 4px;">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3">
+                                        <polyline points="20 6 9 17 4 12" />
+                                    </svg>
+                                </div>
+                                <span>Shipping insurance included in every deal.</span>
+                            </li>
+                            <li style="margin-bottom: 12px; display: flex; align-items: flex-start; gap: 12px;">
+                                <div
+                                    style="width: 20px; height: 20px; color: #10b981; flex-shrink: 0; margin-top: 4px;">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3">
+                                        <polyline points="20 6 9 17 4 12" />
+                                    </svg>
+                                </div>
+                                <span>Identity verified deals at low cost.</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Equal Protection Grid -->
+        <section class="section reveal">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Equal Protection for <span style="color: var(--primary-blue)">Buyers & Sellers</span></h2>
+                    <p>Both sides of the deal deserve total peace of mind.</p>
+                </div>
+                <div class="protection-grid-4">
+                    <div class="p-card">
+                        <div class="p-icon">🛡️</div>
+                        <h3>Buyer Protection</h3>
+                        <p>Your payment is held securely until you confirm the package is in your hands.</p>
+                    </div>
+                    <div class="p-card">
+                        <div class="p-icon">🤝</div>
+                        <h3>Seller Security</h3>
+                        <p>Instant verification and locked payments mean no more fraudulent chargebacks.</p>
+                    </div>
+                    <div class="p-card">
+                        <div class="p-icon">⚡</div>
+                        <h3>Dispute Resolution</h3>
+                        <p>Our expert team handles any hiccups fast. If a deal goes south, we step in.</p>
+                    </div>
+                    <div class="p-card">
+                        <div class="p-icon">👁️</div>
+                        <h3>Identity Verified</h3>
+                        <p>Every user passes a strict identity check. No more anonymous scammers.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="section reveal" id="community">
+            <div class="container">
+                <div class="section-header">
+                    <h2>The Hobby Loves Us ❤️</h2>
+                    <p>Join the thousands of collectors trading safely every day.</p>
+                    <div class="social-icons"
+                        style="display: flex; justify-content: center; gap: 40px; margin-top: 32px; font-weight: 700; color: #64748b;">
+                        <span style="display: flex; align-items: center; gap: 8px;">
+                            <svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24">
+                                <path
+                                    d="M22 12c0-5.52-4.48-10-10-10S2 6.48 2 12c0 4.84 3.44 8.87 8 9.8V15H8v-3h2V9.5C10 7.57 11.57 6 13.5 6H16v3h-2c-.55 0-1 .45-1 1V12h3l-.5 3H13v6.8c4.56-.93 8-4.96 8-9.8z" />
+                            </svg>
+                            Facebook</span>
+                        <span style="display: flex; align-items: center; gap: 8px;">
+                            <svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24">
+                                <path
+                                    d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z" />
+                            </svg>
+                            Instagram</span>
+                        <span style="display: flex; align-items: center; gap: 8px;">
+                            <svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24">
+                                <path
+                                    d="M20.317 4.3698a19.7913 19.7913 0 00-4.8851-1.5152.0741.0741 0 00-.0785.0371c-.211.3753-.4447.8648-.6083 1.2495a18.2739 18.2739 0 00-5.4878 0 11.7448 11.7448 0 00-.6174-1.2495.077.077 0 00-.0785-.0371 19.7363 19.7363 0 00-4.8852 1.5152.0699.0699 0 00-.0321.0277C.5334 9.0458-.319 13.5799.0992 18.0578a.0824.0824 0 00.0312.0561c2.0528 1.5076 4.0413 2.4228 5.9929 3.0294a.0777.0777 0 00.0842-.0276c.4616-.6304.8731-1.2952 1.226-1.9942a.076.076 0 00-.0416-.1057c-.6528-.2476-1.2743-.5495-1.8722-.8923a.077.077 0 01-.0076-.1277c.1258-.0943.2517-.1923.3718-.2914a.0743.0743 0 01.0776-.0105c3.9278 1.7933 8.18 1.7933 12.0614 0a.0739.0739 0 01.0785.0095c.1202.099.246.1971.3728.2924a.077.077 0 01-.0066.1276 12.2986 12.2986 0 01-1.873.8914.0766.0766 0 00-.0407.1067c.3604.698.7719 1.3628 1.225 1.9932a.076.076 0 00.0842.0286c1.961-.6067 3.9495-1.5219 6.0023-3.0294a.082.082 0 00.0313-.0552c.5004-5.177-.8382-9.6739-3.5485-13.6604a.061.061 0 00-.0312-.0286zM8.02 15.3312c-1.1825 0-2.1569-1.0857-2.1569-2.419 0-1.3332.9555-2.4189 2.157-2.4189 1.2108 0 2.1757 1.0952 2.1568 2.419 0 1.3332-.9555 2.4189-2.1569 2.4189zm7.9748 0c-1.1825 0-2.1569-1.0857-2.1569-2.419 0-1.3332.9554-2.4189 2.1569-2.4189 1.2108 0 2.1757 1.0952 2.1568 2.419 0 1.3332-.946 2.4189-2.1568 2.4189z" />
+                            </svg>
+                            Discord</span>
+                    </div>
+                </div>
+                <div class="trust-grid" style="grid-template-columns: repeat(3, 1fr);">
+                    <div class="trust-card" style="text-align: left;">
+                        <div style="color: #fbbf24; margin-bottom: 12px;">★★★★★</div>
+                        <p style="color: var(--text-main);">"Finally can trade without the anxiety of getting burned!
+                            The escrow system is a game
+                            changer."</p>
+                        <div style="margin-top: 20px; font-weight: 700; color: var(--text-dark);">Michael R.</div>
+                    </div>
+                    <div class="trust-card" style="text-align: left;">
+                        <div style="color: #fbbf24; margin-bottom: 12px;">★★★★★</div>
+                        <p style="color: var(--text-main);">"Sold my master set and saved over $400 in fees. Card Trade
+                            is the future of the hobby."</p>
+                        <div style="margin-top: 20px; font-weight: 700; color: var(--text-dark);">Sarah J.</div>
+                    </div>
+                    <div class="trust-card" style="text-align: left;">
+                        <div style="color: #fbbf24; margin-bottom: 12px;">★★★★★</div>
+                        <p style="color: var(--text-main);">"The identity verification makes a huge difference. You know
+                            exactly who you're dealing
+                            with."</p>
+                        <div style="margin-top: 20px; font-weight: 700; color: var(--text-dark);">David K.</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQ -->
+        <section class="section section-bg reveal" id="faq">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Common Questions</h2>
+                </div>
+                <div class="faq-list">
+                    <details open>
+                        <summary>How does the protection actually work?</summary>
+                        <p>We hold your payment in a secure escrow account and only release it to the seller once you've
+                            confirmed receipt and condition of the cards.</p>
+                    </details>
+                    <details>
+                        <summary>Is there a fee for sellers?</summary>
+                        <p>No! Card Trade is fee-free for sellers. We believe in keeping the value within the hobby
+                            community.</p>
+                    </details>
+                    <details>
+                        <summary>What if the card is a fake?</summary>
+                        <p>Our dispute resolution team is trained in card authentication. If a fake is sent, your money
+                            is refunded in full.</p>
+                    </details>
+                    <details>
+                        <summary>How are shipping and tracking handled?</summary>
+                        <p>Sellers are required to upload a valid tracking number through the Card Trade portal. We
+                            track the package in real-time and only release funds 24 hours after the delivery status is
+                            confirmed by the carrier.</p>
+                    </details>
+                    <details>
+                        <summary>Does Card Trade work for international deals?</summary>
+                        <p>Currently, we support trades within the US, UK, and EU. We are working on expanding to global
+                            markets very soon!</p>
+                    </details>
+                    <details>
+                        <summary>How much does it cost?</summary>
+                        <p>Card Trade charges a small 2.5% protection fee to the buyer. This covers the escrow service,
+                            identity verification, and shipping insurance. Sellers pay $0.</p>
+                    </details>
+                </div>
+            </div>
+        </section>
+
+        <div class="container">
+            <div class="cta-section reveal" style="position: relative; overflow: hidden;">
+                <img src="photo-1642403711604-3908e90960ce.jpeg" alt="Trade with Confidence"
+                    style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; object-fit: cover; opacity: 0.2; z-index: 1;">
+                <div style="position: relative; z-index: 2;">
+                    <h2>Trade with confidence. Not risk.</h2>
+                    <p style="margin-bottom: 32px;">Start protecting your card deals today for free.</p>
+                    <a href="#" class="btn btn-primary" style="background: white; color: #003060;">Get Protected Today
+                        →</a>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div style="display: flex; justify-content: space-between; align-items: start;">
+                <div>
+                    <img src="logo transparency-01.png" alt="Logo" style="height: 40px; margin-bottom: 20px;">
+                    <p style="color: var(--text-muted); max-width: 300px;">The safest way to trade collectibles on
+                        social media.</p>
+                </div>
+                <div style="display: flex; gap: 60px;">
+                    <div>
+                        <h4 style="margin-bottom: 16px;">Product</h4>
+                        <ul style="list-style: none; color: var(--text-muted);">
+                            <li><a href="#" style="text-decoration: none; color: inherit;">Security</a></li>
+                            <li><a href="#" style="text-decoration: none; color: inherit;">How it Works</a></li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h4 style="margin-bottom: 16px;">Company</h4>
+                        <ul style="list-style: none; color: var(--text-muted);">
+                            <li><a href="#" style="text-decoration: none; color: inherit;">Privacy</a></li>
+                            <li><a href="#" style="text-decoration: none; color: inherit;">Terms</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Card Trade. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+    <script>
+        const btn = document.getElementById("theme-toggle");
+        const icon = document.getElementById("theme-icon");
+        const body = document.body;
+
+        const scrollBtn = document.createElement("button");
+        scrollBtn.innerHTML = "↑";
+        scrollBtn.style.cssText = "position: fixed; bottom: 30px; right: 30px; width: 50px; height: 50px; background: var(--primary-blue); color: white; border: none; border-radius: 50%; cursor: pointer; display: none; z-index: 1000; box-shadow: 0 4px 12px rgba(0,0,0,0.15); font-size: 1.5rem; font-weight: bold;";
+        document.body.appendChild(scrollBtn);
+
+        window.addEventListener("scroll", () => {
+            if (window.scrollY > 500) {
+                scrollBtn.style.display = "block";
+            } else {
+                scrollBtn.style.display = "none";
+            }
+        });
+
+        scrollBtn.addEventListener("click", () => {
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        });
+
+        // Check for saved theme
+        const savedTheme = localStorage.getItem("theme");
+        if (savedTheme === "dark") {
+            body.classList.add("dark-mode");
+            icon.innerText = "☀️";
+        }
+
+        btn.addEventListener("click", () => {
+            body.classList.toggle("dark-mode");
+            const isDark = body.classList.contains("dark-mode");
+            icon.innerText = isDark ? "☀️" : "🌙";
+            localStorage.setItem("theme", isDark ? "dark" : "light");
+        });
+
+        // Intersection Observer for animations
+        const observerOptions = {
+            threshold: 0.1
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('active');
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+    </script>
+</body>
+
+</html>
