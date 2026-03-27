@@ -90,9 +90,14 @@ h4 {
 
 .logo {
     width: 100px;
-    /* Refined width */
+    /* Balanced default */
     display: flex;
     align-items: center;
+}
+
+.footer .logo {
+    width: 120px;
+    /* Slightly smaller in footer */
 }
 
 .logo img {
